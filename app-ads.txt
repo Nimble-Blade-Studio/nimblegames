@@ -1,5 +1,5 @@
 # app-ads.txt for nimbleblade.games
-# Generated 2026-11-16 13:20 UTC from: _old.txt, admob.txt, meta.txt, pangle.txt, unity.txt
+# Generated 2026-11-27 06:28 UTC from: _old.txt, admob.txt, meta.txt, pangle.txt, unity.txt, vungle.txt
 
 OWNERDOMAIN=nimbleblade.games
 
@@ -285,3 +285,6 @@ smartclip.net, 14679, RESELLER
 pubmatic.com, 160145, RESELLER, 5d62403b186f2ace
 pubmatic.com, 165750, RESELLER, 5d62403b186f2ace
 dauup.com, 34222, RESELLER, 4daba13e2b0dfd9
+
+# vungle.txt
+vungle.com, 6b05fb435121db479aaab0fc, DIRECT, c107d686becd2d77
